@@ -1,5 +1,5 @@
 ## Participants
-Clemens, Peter, Annabella, Kristina
+Clemens, Peter, Annabella, Kristina, Laurent
 
 ## Reports/Notes
 * Current status
