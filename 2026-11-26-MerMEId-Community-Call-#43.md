@@ -14,3 +14,6 @@
 * Classifications
 
 ## Development/Open Issues
+
+## Next Call
+28 January 2027
