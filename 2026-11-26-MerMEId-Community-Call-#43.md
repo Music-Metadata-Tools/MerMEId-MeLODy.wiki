@@ -16,4 +16,4 @@
 ## Development/Open Issues
 
 ## Next Call
-28 January 2027
+28 January 2027 3 pm
